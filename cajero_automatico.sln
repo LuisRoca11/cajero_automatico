@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cajero_automatico", "cajero_automatico\cajero_automatico.csproj", "{9892D1BA-A886-42F0-A036-2459BEEF477E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9892D1BA-A886-42F0-A036-2459BEEF477E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9892D1BA-A886-42F0-A036-2459BEEF477E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9892D1BA-A886-42F0-A036-2459BEEF477E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9892D1BA-A886-42F0-A036-2459BEEF477E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F32FF86D-B671-4C73-8487-A56C2B554A76}
+	EndGlobalSection
+EndGlobal

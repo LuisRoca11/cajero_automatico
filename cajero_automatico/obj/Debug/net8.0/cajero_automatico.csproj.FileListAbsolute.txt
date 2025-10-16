@@ -1,0 +1,14 @@
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\cajero_automatico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\cajero_automatico.AssemblyInfoInputs.cache
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\cajero_automatico.AssemblyInfo.cs
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\cajero_automatico.csproj.CoreCompileInputs.cache
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\bin\Debug\net8.0\cajero_automatico.exe
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\bin\Debug\net8.0\cajero_automatico.deps.json
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\bin\Debug\net8.0\cajero_automatico.runtimeconfig.json
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\bin\Debug\net8.0\cajero_automatico.dll
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\bin\Debug\net8.0\cajero_automatico.pdb
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\cajero_automatico.dll
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\refint\cajero_automatico.dll
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\cajero_automatico.pdb
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\cajero_automatico.genruntimeconfig.cache
+C:\Users\luis1\source\repos\cajero_automatico\cajero_automatico\obj\Debug\net8.0\ref\cajero_automatico.dll
